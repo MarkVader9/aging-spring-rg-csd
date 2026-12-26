@@ -17,20 +17,20 @@ This repository combines **(1) a closed-form Goldenfeld RG + Lambert-W + univers
 1. **Goldenfeld Perturbative RG (Adiabatic Regime):**
    Removing secular terms via the envelope condition yields the adiabatic amplitude law $A(t) = C\,k(t)^{-1/4}$ and exact accumulated phase
    $$\Phi(t) = \frac{1}{p}\left(\frac{2}{\varepsilon}\right)^{1/p}\gamma\!\left(\frac{1}{p}, \frac{1}{2}\varepsilon t^p\right), \qquad \Phi_\infty(\varepsilon, p) = \Gamma\!\left(1 + \frac{1}{p}\right)\left(\frac{2}{\varepsilon}\right)^{1/p}.$$
-2. **Exact Lambert-W Breakdown Scale $t^*(\varepsilon, p)$:**
-   Solving the adiabatic breakdown criterion $|\dot{\omega}(t^*)|/\omega(t^*)^2 = 1$ gives exact closed-form solutions via $W_0$ ($p > 1$) and $W_{-1}$ ($0 < p < 1$, where $W_0$ captures the $t \to 0^+$ singular-slope boundary layer), strictly separating finite-time scale collision from Kneser's asymptotic non-oscillation condition $\limsup_{t\to\infty} t^2 k(t) < 1/4$.
+2. **Exact Lambert-W Breakdown Scale $t^\ast(\varepsilon, p)$:**
+   Solving the adiabatic breakdown criterion $|\dot{\omega}(t^\ast)|/\omega(t^\ast)^2 = 1$ gives exact closed-form solutions via $W_0$ ($p > 1$) and $W_{-1}$ ($0 < p < 1$, where $W_0$ captures the $t \to 0^+$ singular-slope boundary layer), strictly separating finite-time scale collision from Kneser's asymptotic non-oscillation condition $\limsup_{t\to\infty} t^2 k(t) < 1/4$.
 3. **Universal Local Bessel Crossover and Phase Selection:**
-   Near $t^*$, the quadratic exponent remainder scales as $O(1/\ln(2/\varepsilon)) \ll 1$, reducing every $p > 0$ locally to $x(t) \approx c_J J_0(z) + c_Y Y_0(z)$ with $z(t) = e^{-\frac{1}{2}\alpha(t - t^*)}$ and $\alpha = \varepsilon p (t^*)^{p-1}$. Matched asymptotics directly predict:
+   Near $t^\ast$, the quadratic exponent remainder scales as $O(1/\ln(2/\varepsilon)) \ll 1$, reducing every $p > 0$ locally to $x(t) \approx c_J J_0(z) + c_Y Y_0(z)$ with $z(t) = e^{-\frac{1}{2}\alpha(t - t^\ast)}$ and $\alpha = \varepsilon p (t^\ast)^{p-1}$. Matched asymptotics directly predict:
    * Asymptotic ballistic drift velocity $v_{\mathrm{RG-B}} = -C\sqrt{\alpha/\pi}\sin(\Phi_\infty - \phi_0 - \pi/4)$ (Krisner & Troy Theorem (ii)).
    * Phase-selection condition $\Phi_\infty - \phi_0 - \pi/4 \equiv 0 \pmod{\pi}$ for special bounded freezing states (Krisner & Troy Theorem (iii), recovering exact $J_0$ for $p = 1$).
 4. **Quantitative Refutation of the Naive Scheffer (2009) Parallel:**
-   Driving both the conservative aging spring $x'' + k(t)x = 0$ and the dissipative stochastic fold-bifurcation model $x'' + \gamma x' + k(t)x - \beta x^2 = \sigma\xi(t)$ with the exact same decaying stiffness $k(t) = e^{-\varepsilon t^p}$ ($p = 1.5$, $\varepsilon = 0.0025$) separates geometric curve-flattening ($\cos(\omega\Delta t) \to 1$) from genuine dissipative critical slowing down ($\mathrm{Re}(\lambda_+) \to 0^-$) and abrupt barrier escape (median $t_{\mathrm{tip}} \approx 140.59$ vs. adiabatic breakdown $t^* = 203.25$).
+   Driving both the conservative aging spring $x'' + k(t)x = 0$ and the dissipative stochastic fold-bifurcation model $x'' + \gamma x' + k(t)x - \beta x^2 = \sigma\xi(t)$ with the exact same decaying stiffness $k(t) = e^{-\varepsilon t^p}$ ($p = 1.5$, $\varepsilon = 0.0025$) separates geometric curve-flattening ($\cos(\omega\Delta t) \to 1$) from genuine dissipative critical slowing down ($\mathrm{Re}(\lambda_+) \to 0^-$) and abrupt barrier escape (median $t_{\mathrm{tip}} \approx 140.59$ vs. adiabatic breakdown $t^\ast = 203.25$).
 
 ---
 
 ## Quantitative Verification (DOP853 vs. Matched RG-Bessel Theory)
 
-| Exponent $p$ | $\varepsilon$ | $t^*(\varepsilon, p)$ | Local rate $\alpha$ | $\Delta t_{\mathrm{tr}}/t^*$ | $v_{\mathrm{num}}$ (DOP853) | $v_{\mathrm{RG-B}}$ (Theory) | Rel. Error |
+| Exponent $p$ | $\varepsilon$ | $t^\ast(\varepsilon, p)$ | Local rate $\alpha$ | $\Delta t_{\mathrm{tr}}/t^\ast$ | $v_{\mathrm{num}}$ (DOP853) | $v_{\mathrm{RG-B}}$ (Theory) | Rel. Error |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | `0.5` | `0.2500` | `2927.75` | `0.0023` | `0.148` | `-0.02513` | `-0.02640` | **5.05%** |
 | `1.0` | `0.0500` | `147.56` | `0.0500` | `0.136` | `-0.12648` | `-0.12609` | **0.30%** |
