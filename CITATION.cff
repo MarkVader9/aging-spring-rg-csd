@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this analysis, figures, or code, please cite it as below."
+title: "Generalized Aging Spring: Goldenfeld RG, Universal Bessel Crossover, and the Scheffer CSD Caveat"
+type: software
+authors:
+  - alias: MarkVader9
+    given-names: Marek
+date-released: 2026-12-26
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/MarkVader9/aging-spring-rg-csd"
+keywords:
+  - aging spring
+  - renormalization group
+  - matched asymptotics
+  - Lambert W function
+  - Kneser non-oscillation theorem
+  - critical slowing down
+  - early warning signals
+  - dynamical systems
+references:
+  - type: article
+    title: "New insights into the behavior of the classic aging spring problem"
+    authors:
+      - family-names: Krisner
+        given-names: Edward V.
+      - family-names: Troy
+        given-names: William C.
+    journal: "Discrete and Continuous Dynamical Systems"
+    volume: 46
+    start: 331
+    end: 347
+    year: 2026
+    doi: "10.3934/dcds.2025102"
+  - type: article
+    title: "Early-warning signals for critical transitions"
+    authors:
+      - family-names: Scheffer
+        given-names: Marten
+    journal: "Nature"
+    volume: 461
+    issue: 7260
+    start: 53
+    end: 59
+    year: 2009
+    doi: "10.1038/nature08227"
+  - type: article
+    title: "Untersuchungen ueber die reellen Nullstellen der Integrale linearer Differentialgleichungen"
+    authors:
+      - family-names: Kneser
+        given-names: Adolf
+    journal: "Mathematische Annalen"
+    volume: 42
+    start: 409
+    end: 435
+    year: 1893
